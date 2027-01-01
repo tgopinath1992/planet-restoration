@@ -1,0 +1,20 @@
+{
+ "id": "planet-restoration",
+ "title": "Planet Restoration",
+ "slug": "planet-restoration",
+ "order": 11,
+ "tagline": "Bring a dead planet back to life.",
+ "category": "Progression Universe",
+ "tags": [
+  "Simulation",
+  "Science"
+ ],
+ "version": "0.0.0",
+ "status": "planned",
+ "android_package": "com.baniantree.planetrestoration",
+ "platforms": [],
+ "languages": [
+  "en"
+ ],
+ "accessibility": []
+}
