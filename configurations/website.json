@@ -1,0 +1,56 @@
+{
+  "id": "p11",
+  "slug": "planet-restoration",
+  "name": "Planet Restoration",
+  "tagline": "Bring a dead planet back to life.",
+  "description": "Bring a dead planet back to life. The planet on screen changes with everything you do, and nature starts doing the work for you.",
+  "overview": "Planet Restoration is a planned game in the Progression Universe. Clean air, water and soil in turn, and let each one make the next easier. You climb step by step: dust, first rain, moss, forest, animals, a whole living world. What makes it different: the planet on screen changes with everything you do, and nature starts doing the work for you. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "category": "Progression Universe",
+  "alsoIn": [
+    "Simulation",
+    "Kids & Educational"
+  ],
+  "tags": [
+    "simulation",
+    "science",
+    "progression"
+  ],
+  "coverImage": "/games/planet-restoration/card.jpg",
+  "screenshots": [],
+  "trailerUrl": null,
+  "gameUrl": null,
+  "googlePlayUrl": null,
+  "appStoreUrl": null,
+  "sourceUrl": "https://github.com/tgopinath1992/planet-restoration",
+  "version": "0.0.0",
+  "updatedDate": "2027-01-02",
+  "playerMode": [
+    "single"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 1,
+  "difficulty": "Easy",
+  "difficultyLevels": [],
+  "featured": false,
+  "status": "coming-soon",
+  "forKids": true,
+  "ageRange": "7+",
+  "devices": [
+    "Web",
+    "Mobile web",
+    "Tablet",
+    "Desktop"
+  ],
+  "features": [
+    "Clean the air, water and soil in turn",
+    "A planet that changes with everything you do",
+    "From dust to rain, forest and animals",
+    "Nature starts doing the work with you"
+  ],
+  "howToPlay": [
+    "Clean air, water and soil in turn, and let each one make the next easier.",
+    "Dust, first rain, moss, forest, animals, a whole living world.",
+    "The planet on screen changes with everything you do, and nature starts doing the work for you."
+  ],
+  "accent": "#4CC38A"
+}
