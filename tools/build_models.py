@@ -77,4 +77,8 @@ m = Model('rocket'); m.lathe([(0, 1.5), (.1, 1.36), (.2, 1.1), (.24, .75), (.2, 
 for i in range(3): a = i * 120; m.box((.05, .4, .26), (.24 * math.sin(math.radians(a)), .06, .24 * math.cos(math.radians(a))), '#e0503c', r=(0, a, 0), taper=.5)
 m = Model('flame', ground=False, ao=0); m.lathe([(0, 0), (.15, -.1), (.12, -.3), (0, -.75)], (0, 0, 0), ('#ff7a1a', '#ffe680'), n=10, mat=GLOW)
 m = Model('dust', ground=False, ao=.7); m.ball(.3, (0, 0, 0), '#ffffff', lumps=.3, seed=5)
+# ---- the two who look after the planet ----
+def seedling(m): m.cyl(.08, .11, (.42, .5, .24), '#c8643c', top=.1, n=12, joint=HAND); m.ball((.12, .13, .12), (.42, .72, .24), '#6abf4b', n=2, joint=HAND)
+def can(m): m.cyl(.1, .18, (.42, .3, .2), '#4a9ad8', n=12, joint=HAND); m.tube([(.42, .38, .28), (.42, .5, .44)], .02, '#4a9ad8', n=6, joint=HAND)
+human('gardener', '#8a5432', '#1c1210', '#f0a030', '#eef2f4', 'curly', hold=seedling); human('ranger', '#f0c8a4', '#a84a20', '#4aa8e8', '#eef2f4', 'tail', hat='cap', hatc='#ffffff', hold=can)
 save(HERE + '/../assets/models.bin')

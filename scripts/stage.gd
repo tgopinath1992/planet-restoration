@@ -24,6 +24,9 @@ var _mat := ShaderMaterial.new()
 var _map: Image
 var _map_of := -1
 var _things: Array = []
+var _walker: Array = []
+var _heading := [0.0, 0.0]
+var _hover := [0.0, 0.0]
 var _small: Array = []
 var _now := Vector3.ZERO
 var _waves: Array = []
@@ -73,7 +76,7 @@ func _ready() -> void:
 	for n in [_globe, _shell, _glow]:
 		n.custom_aabb = AABB(Vector3(-2, -2, -2), Vector3(4, 4, 4))
 		view.add_child(n)
-	for i in 46:
+	for i in 18:
 		_dust.append([Vector3(randf_range(-1, 1), randf_range(-0.16, 0.16), 0), randf() * TAU, randf_range(4.1, 5.0), randf_range(0.05, 0.16)])
 	air(Color("0a1230"), Color("1b2350"), Color("241a4a"), 0.0, 1.0)
 
@@ -319,6 +322,7 @@ func _scene(real: float) -> void:
 	var y := atan2(cam.position.x, cam.position.z)
 	light(Vector3(-28 - rad_to_deg(pitch) * 0.5, rad_to_deg(y) - 38.0, 0), Color("fff2dc"), 0.95, Color("8fa6da"), 0.34)
 	_living(real, t)
+	_people(t)
 	_working(t)
 	for i in _small.size():
 		var a := t * (0.06 + 0.01 * i) + TAU * i / maxf(_small.size(), 1.0) + 0.6
@@ -393,6 +397,30 @@ func _living(real: float, t: float) -> void:
 					put_t("drop", _stand(p, top_of(p) + 0.2 * (1.0 - u), 0, 0.55 * e.born * calm_one()))
 		var grow: float = (e.born + sin(e.born * PI) * 0.35) * TALL[e.id]
 		put_t(e.id, _stand(q, (1.02 if e.id in ["bee", "parrot", "rain"] else top_of(q) - 0.004) + up, turn, grow), act)
+
+## Two people look after the planet. They walk to where you look, and float over water.
+func _people(t: float) -> void:
+	var front_now := to_planet(centre())
+	if front_now.length() < 0.5:
+		return
+	for i in 2:
+		var side := front_now.cross(Vector3.UP).normalized()
+		var a := t * 0.12 * (1.0 if i == 0 else -1.0) + i * 2.6
+		var goal := (front_now + (side * cos(a) + front_now.cross(side) * sin(a)) * 0.45).normalized()
+		if _walker.size() <= i:
+			_walker.append(goal)
+		var was: Vector3 = _walker[i]
+		var far := was.angle_to(goal)
+		var q := goal if calm_one() == 0.0 or far < 0.001 else was.slerp(goal, minf(get_process_delta_time() * 0.5 / maxf(far, 0.01), 1.0)).normalized()
+		_walker[i] = q
+		var to := goal - was
+		if to.length() > 0.004:
+			# Which way is ahead, seen on the ground here.
+			var east := q.cross(Vector3(0.02, 1, 0.03)).normalized()
+			_heading[i] = lerp_angle(_heading[i], atan2(to.dot(east), to.dot(east.cross(q))), 0.06)
+		var sea: float = lerpf(0.18, 0.49, smoothstep(0.0, 0.85, _now.y))
+		_hover[i] = move_toward(_hover[i], 1.0 if height(q) < sea else 0.0, get_process_delta_time() * 2.0)
+		put_t(["gardener", "ranger"][i], _stand(q, top_of(q) + 0.05 * _hover[i], _heading[i], 0.5), Color(t * 6.0 + i, 0.6 * (1.0 - 0.8 * _hover[i]) * calm_one(), 0.05, 0))
 
 func calm_one() -> float:
 	return 1.0 if BT.motion() else 0.0

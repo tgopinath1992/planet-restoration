@@ -1,4 +1,4 @@
-# Status: 0.1.0, small playable version
+# Status: 0.1.1, small playable version
 
 ## In the game
 A dusty little planet turns in space, and you bring it back to life. Air helps water, water helps soil, and soil helps air, so the art is to keep the three in step. Touch the globe to work on it, build helpers that never rest, calm dust storms, fires and sour rain, and watch moss, forests, deer and finally a whale arrive. Each living planet stays with you and makes the next one easier.
