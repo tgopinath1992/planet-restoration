@@ -3,8 +3,8 @@
   "slug": "planet-restoration",
   "name": "Planet Restoration",
   "tagline": "Bring a dead planet back to life.",
-  "description": "Bring a dead planet back to life. The planet on screen changes with everything you do, and nature starts doing the work for you.",
-  "overview": "Planet Restoration is a planned game in the Progression Universe. Clean air, water and soil in turn, and let each one make the next easier. You climb step by step: dust, first rain, moss, forest, animals, a whole living world. What makes it different: the planet on screen changes with everything you do, and nature starts doing the work for you. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "description": "A dusty little planet turns in space. Care for its air, water and soil, and watch it come alive in 3D, from first moss to forests and whales.",
+  "overview": "Turn the planet with your finger and look at it from every side. Air helps water, water helps soil and soil helps air, so the art is to keep the three in step. Touch the globe to work on it and build helpers that never rest: air towers, comet catchers, worm boxes and seed drones. Calm dust storms, fires and sour rain. Seas fill, ice grows at the poles, moss becomes forest, and one day a whale swims by. A living planet stays with you, makes everything faster, and the next one has a rule of its own. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Simulation",
@@ -16,13 +16,34 @@
     "progression"
   ],
   "coverImage": "/games/planet-restoration/card.jpg",
-  "screenshots": [],
+  "screenshots": [
+    {
+      "src": "/games/planet-restoration/screen-desktop.jpg",
+      "alt": "A dusty orange planet with the first small lakes",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/planet-restoration/screen-desktop-2.jpg",
+      "alt": "A blue and green planet with trees, animals and machines all around it",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/planet-restoration/screen-phone.jpg",
+      "alt": "A dusty orange planet with the first small lakes, on a phone",
+      "kind": "phone"
+    },
+    {
+      "src": "/games/planet-restoration/screen-phone-2.jpg",
+      "alt": "A blue and green planet with trees, animals and machines all around it, on a phone",
+      "kind": "phone"
+    }
+  ],
   "trailerUrl": null,
-  "gameUrl": null,
+  "gameUrl": "https://planet-restoration-web.vercel.app",
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/planet-restoration",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -32,7 +53,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "coming-soon",
+  "status": "beta",
   "forKids": true,
   "ageRange": "7+",
   "devices": [
@@ -42,15 +63,33 @@
     "Desktop"
   ],
   "features": [
-    "Clean the air, water and soil in turn",
-    "A planet that changes with everything you do",
-    "From dust to rain, forest and animals",
-    "Nature starts doing the work with you"
+    "Real 3D: drag to turn the view, pinch or scroll to come closer",
+    "Air, water and soil help each other",
+    "Helpers that work day and night",
+    "Twelve living things, each with a true fact",
+    "Planets with their own rules, without an end",
+    "An autopilot you can switch on and off, and 1×, 2× and 4× speed",
+    "Saves on your device, with no login"
   ],
   "howToPlay": [
-    "Clean air, water and soil in turn, and let each one make the next easier.",
-    "Dust, first rain, moss, forest, animals, a whole living world.",
-    "The planet on screen changes with everything you do, and nature starts doing the work for you."
+    "Touch the planet, or hold, to work on it. Drag to turn it.",
+    "Choose air, water or soil with the three round buttons. The bright one needs you most.",
+    "Buy helpers with the life you collect.",
+    "Tap storms and fires to calm them.",
+    "When the planet lives, fly to the next one."
   ],
-  "accent": "#4CC38A"
+  "accent": "#4CC38A",
+  "iconImage": "/games/planet-restoration/icon.jpg",
+  "supportUrl": "https://github.com/tgopinath1992/planet-restoration/issues/new/choose",
+  "privacyUrl": "/privacy",
+  "releaseDate": "2027-01-02",
+  "releaseNotes": [
+    "First playable version, small on purpose."
+  ],
+  "accessibility": [
+    "Keyboard play",
+    "Less movement",
+    "High contrast",
+    "Larger text"
+  ]
 }

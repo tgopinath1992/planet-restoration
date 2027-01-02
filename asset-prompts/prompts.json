@@ -4,6 +4,21 @@
    "size": "1536x1024",
    "transparent": false,
    "prompt": "Create an image, landscape 3:2 (1536x1024). Key art for a game called Planet Restoration: one small round planet filling the centre, its left side cracked, dusty and brown, changing smoothly across to a lush right side with forests, rivers, waterfalls, clouds and a rainbow; a tiny glowing green sprout stands exactly on the border at the top; calm starry space behind. Main subject centred, with spare room at left and right. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, warm key light from upper left, cool rim light, crisp silhouettes, saturated but natural colours. No people, no hands, no text, no letters, no logos, no watermark."
+  },
+  "planet-life": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate plants and animals in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. All animals full body, side view facing LEFT. Row 1: a round cushion of bright green moss; a curly green fern; a small clump of colourful wild flowers; a tall rounded pine tree. Row 2: a big leafy oak tree; a friendly striped bee; a green frog; a sea turtle. Row 3: a red and blue parrot standing; a young deer; a grey elephant; a blue whale. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, light from above, crisp silhouettes, saturated but natural colours. No people, no text, no letters, no grid lines, no ground shadows, no watermark."
+  },
+  "planet-things": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate objects for a game about repairing a planet in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. Row 1: a white round air cleaning tower with green leaves on it; an ice comet held in a big claw machine on legs; a wooden box full of dark soil with pink worms; a small round flying seed drone with propellers. Row 2: a fluffy rain cloud with drops; a glass greenhouse dome with plants; a wave power machine, a yellow float on blue water; a round woven beehive. Row 3: a swirl of fresh pale blue wind; a shiny water drop; a small heap of dark soil with a green sprout; a small gold and blue satellite with solar panels. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, light from above, crisp silhouettes, saturated but natural colours. No people, no text, no letters, no grid lines, no ground shadows, no watermark."
+  },
+  "planet-space": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: deep calm outer space in dark blue and violet, with a soft colourful nebula only near the left and right edges, many tiny stars and two very small far planets in the top corners; the middle is dark, empty and uncluttered. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, saturated but natural colours. No people, no animals, no text, no letters, no signs, no watermark."
   }
  }
 }

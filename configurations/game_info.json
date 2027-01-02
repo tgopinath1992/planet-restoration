@@ -1,20 +1,28 @@
 {
- "id": "planet-restoration",
- "title": "Planet Restoration",
- "slug": "planet-restoration",
- "order": 11,
- "tagline": "Bring a dead planet back to life.",
- "category": "Progression Universe",
- "tags": [
-  "Simulation",
-  "Science"
- ],
- "version": "0.0.0",
- "status": "planned",
- "android_package": "com.baniantree.planetrestoration",
- "platforms": [],
- "languages": [
-  "en"
- ],
- "accessibility": []
+  "id": "planet-restoration",
+  "title": "Planet Restoration",
+  "slug": "planet-restoration",
+  "order": 11,
+  "tagline": "Bring a dead planet back to life.",
+  "category": "Progression Universe",
+  "tags": [
+    "Simulation",
+    "Science"
+  ],
+  "version": "0.1.0",
+  "status": "vertical-slice",
+  "android_package": "com.baniantree.planetrestoration",
+  "platforms": [
+    "Web",
+    "Android"
+  ],
+  "languages": [
+    "en"
+  ],
+  "accessibility": [
+    "Keyboard play",
+    "Less movement",
+    "High contrast",
+    "Larger text"
+  ]
 }
